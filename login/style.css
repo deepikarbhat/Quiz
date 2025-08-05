@@ -1,0 +1,22 @@
+
+        body {
+            background-color: #f8f9fa;
+        }
+        .login-container {
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .captcha-box {
+            font-size: 20px;
+            letter-spacing: 3px;
+            font-weight: bold;
+            background: #e9ecef;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+        }
+    
