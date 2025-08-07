@@ -1,0 +1,53 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.form-container {
+  max-width: 500px;
+  width: 100%;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.btn {
+  width: 100%;
+}
+
+.otp-input-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.otp-box {
+  width: 48px;
+  height: 56px;
+  font-size: 24px;
+  text-align: center;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  outline: none;
+}
+
+.otp-box:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.1rem rgba(220, 53, 69, 0.25);
+}
+
+h5 {
+  font-weight: 600;
+  color: #dc3545;
+}
+
+#resend-otp,
+#verify-otp {
+  width: 48%;
+}
